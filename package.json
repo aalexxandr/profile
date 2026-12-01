@@ -22,7 +22,7 @@
     "prepare": "husky"
   },
   "dependencies": {
-    "@formatjs/intl-localematcher": "^0.10.1",
+    "@formatjs/intl-localematcher": "^0.10.3",
     "@hookform/resolvers": "7.0.6",
     "clsx": "^2.1.1",
     "lottie-react": "^3.1.2",
